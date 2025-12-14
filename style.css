@@ -275,11 +275,6 @@ text-decoration: none;
   gap: 0.5rem;
   text-align: left;
 }
-/* .info a{
-grid-template-columns: 1fr 1fr 1fr;
-gap: 4rem;
-align-items: center;
-} */
 
 .footer-logo{
   width: 50px;
